@@ -1,0 +1,30 @@
+{
+  "name": "page-analyzer",
+  "version": "1.0.0",
+  "description": "A simple HTML page analyzer that counts links and analyzes page structure",
+  "main": "analyze.js",
+  "bin": {
+    "analyze": "./analyze.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node analyze.js"
+  },
+  "dependencies": {
+    "jsdom": "^23.0.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "html",
+    "parser",
+    "analyzer",
+    "links",
+    "web-scraping"
+  ],
+  "author": "Road Genius Applicant",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
